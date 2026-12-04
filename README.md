@@ -1,84 +1,82 @@
 # Gashaw Kidanu
 
-**Software Engineering · Cybersecurity · Data-Driven Systems**
+**Software Engineering · Cybersecurity · Systems**
 
-I build practical software and study how to make the systems behind it more secure, reliable, and useful.
+I work across two connected questions: how to build useful software, and how to understand whether the systems behind it can be trusted.
 
-My work brings together application development, cybersecurity operations, and data-focused problem solving. I am interested in the full lifecycle of a system: understanding the problem, designing the architecture, implementing the solution, testing its behavior, and improving it over time.
+My background brings together cybersecurity operations, data analysis, system administration, and application development. I enjoy working close to the problem—understanding the workflow, shaping the technical design, building the application, and examining how it behaves in practice.
+
+I care about software that is clear to use, maintainable to operate, and designed with security and data integrity in mind.
 
 ---
 
-## About
+## What I work on
 
-I work across software engineering and cybersecurity, with interests in:
+- **Application engineering** — backend services, APIs, and business applications.
+- **Application security** — web and Android assessment, secure development, and practical testing.
+- **Systems and data** — Linux environments, databases, access control, auditability, and automation.
+- **Applied technology** — exploring where newer approaches, including AI, solve concrete operational problems.
 
-- Building backend services, APIs, and business applications.
-- Web and Android application security assessment.
-- Data integrity, access control, and auditability.
-- Linux-based systems, automation, and operational reliability.
-- Applying emerging technologies to practical enterprise problems.
+I see engineering and security as parts of the same discipline. Understanding how a system is built makes it easier to assess; understanding how it can fail makes it possible to build it better.
 
-I value clear engineering decisions, maintainable implementations, and security that is considered from the beginning—not treated as a final checklist.
+## Selected work
 
-## Selected Projects
-
-A few projects that represent the areas I build and explore.
+These projects represent different parts of that practice: security tooling, developer utilities, and software shaped around operational needs.
 
 ### [burp-frame](https://github.com/Gashaw512/burp-frame)
-**Android security tooling · Python · CLI**
+**Android application security · Python · CLI**
 
-A cross-platform command-line toolkit that brings together recurring Android application assessment workflows, including device management, certificate configuration, traffic-interception setup, and dynamic-analysis integrations.
+A command-line toolkit for bringing common Android application assessment tasks into one workflow. It connects device management, certificate configuration, proxy setup, and dynamic-analysis integrations for authorized testing.
+
+### [scaffoldor](https://github.com/Gashaw512/scaffoldor)
+**Developer tooling · Python · FastAPI · React · Keycloak**
+
+A CLI project for scaffolding full-stack application foundations, bringing together a FastAPI backend, React frontend, Keycloak authentication integration, and supporting development configuration.
 
 ### [EFM-FIR](https://github.com/Gashaw512/EFM-FIR)
-**Enterprise application · FastAPI · React · PostgreSQL**
+**Enterprise software · FastAPI · React · PostgreSQL**
 
-A fraud incident management application focused on structured incident records, investigation workflows, historical data, entity information, reporting, and access control. It is designed to complement existing transaction-monitoring systems, not replace them.
+An incident-management application focused on structured records, investigation workflows, historical information, entity data, reporting, and access control. It explores how a well-defined internal system can support fraud-management work alongside existing monitoring platforms.
+
+*This repository documents an ongoing development project. Its own readiness notes identify business acceptance and production authorization as outstanding.*
 
 ### [Liyu POS](https://github.com/Gashaw512/liyu-pos)
-**Business software · Next.js · TypeScript · Supabase**
+**Business applications · Next.js · TypeScript · Supabase**
 
-A point-of-sale and operations platform designed with Ethiopian retail and hospitality use cases in mind. The project explores inventory, shift reconciliation, reporting, multilingual interfaces, and continuity when connectivity is unreliable.
-
-### [Fraud Watchlist](https://github.com/Gashaw512/fraud-watchlist)
-**Full-stack application · FastAPI · Next.js · Oracle**
-
-An application for managing structured watchlist records, with role-based access, search, audit activity, and analyst-oriented decision-support features.
+A point-of-sale and operations platform exploring the needs of Ethiopian retail and hospitality businesses. Its scope includes sales, inventory, shift reconciliation, reporting, multilingual use, and offline-capable workflows.
 
 ---
 
 ## Technologies
 
 **Languages**  
-Python · JavaScript · TypeScript · SQL
+Python · TypeScript · JavaScript · SQL
 
 **Application development**  
-FastAPI · React · Next.js · Node.js · PostgreSQL · Oracle · Supabase
+FastAPI · React · Next.js · PostgreSQL · Oracle · Supabase
 
-**Security and assessment**  
+**Security assessment**  
 Burp Suite · OWASP ZAP · Frida · MobSF · Nmap · Nessus · Wireshark
 
-**Systems and engineering**  
+**Systems and tooling**  
 Linux · Git · Docker · API design · Database design · Automation
 
-I use tools according to the problem at hand. My priority is understanding the system and choosing an approach that is effective, maintainable, and appropriate to its environment.
+These are tools and technologies I use across projects and technical work—not a checklist of expertise. I am most interested in understanding the underlying systems and applying the right tools to the problem.
 
-## Current Areas of Exploration
+## Areas I keep exploring
 
 - Secure software development and practical DevSecOps.
-- Android application security and dynamic analysis.
-- API security, backend architecture, and database integrity.
+- Web and Android application security.
+- API design, backend architecture, and database integrity.
 - Security automation and technical investigation.
-- Practical applications of AI in enterprise systems and cybersecurity.
+- Practical uses of AI in enterprise software and cybersecurity.
 
-## Connect
+## Elsewhere
 
-I welcome thoughtful technical discussions, collaboration, and opportunities to build useful software.
-
-- **LinkedIn:** [Gashaw Kidanu](https://www.linkedin.com/in/gashaw-kidanu-b52238233/)
-- **Portfolio:** [gashawkidane.vercel.app](https://gashawkidane.vercel.app/)
-- **Email:** [kidanugashaw@gmail.com](mailto:kidanugashaw@gmail.com)
-- **GitHub:** [@Gashaw512](https://github.com/Gashaw512)
+- [LinkedIn](https://www.linkedin.com/in/gashaw-kidanu-b52238233/)
+- [Portfolio](https://gashawkidane.vercel.app/)
+- [Email](mailto:kidanugashaw@gmail.com)
 
 ---
 
-<sub>Build with purpose. Understand the system. Improve it continuously.</sub>
+<sub>Build carefully. Understand deeply. Make systems better.</sub>
