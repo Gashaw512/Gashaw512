@@ -1,79 +1,84 @@
-<!-- Banner -->
-<!-- ![Banner](https://github.com/Gashaw512/asset/blob/main/gitbanner.png)  -->
+# Gashaw Kidanu
 
-# 👋 Hi, I'm Gashaw Kidanu
+**Software Engineering · Cybersecurity · Data-Driven Systems**
 
-🎓 **Software & Cybersecurity Engineer**  
-🛡️ Passionate about building secure, scalable, and impactful tech solutions.  
-💼 Focused on Penetration Testing | Secure App Development | Threat Analysis 
+I build practical software and study how to make the systems behind it more secure, reliable, and useful.
 
----
-
-## 👨‍💻 About Me
-
-I'm a dedicated **Software Engineer** with a strong foundation in **Cybersecurity**. I specialize in building full-stack applications and conducting real-world penetration testing to secure digital environments. My mission is to bridge the gap between functionality and security, ensuring that modern solutions are both **user-friendly** and **defensible**.
-
-🔍 Currently exploring:  
-- Mobile App Security (Frida, MobSF, Jadx)  
-- Web App Pentesting (Burp Suite, OWASP Top 10)  
-- Secure Coding Practices & DevSecOps
-
-🎧 Fun Fact: I write better code when listening to Lo-Fi music ☕🎶
+My work brings together application development, cybersecurity operations, and data-focused problem solving. I am interested in the full lifecycle of a system: understanding the problem, designing the architecture, implementing the solution, testing its behavior, and improving it over time.
 
 ---
 
-## 🚀 Tech Stack & Tools
+## About
 
-### 💻 Programming Languages
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" width="35"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="JavaScript" width="35"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" title="TypeScript" width="35"/>
-</p>
+I work across software engineering and cybersecurity, with interests in:
 
-### 🧰 Frameworks & Platforms
-<p>
-  <img src="https://www.vectorlogo.zone/logos/reactjs/reactjs-icon.svg" title="React.js" width="35"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" title="Node.js" width="35"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" title="Flask" width="35"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" title="Firebase" width="35"/>
-</p>
+- Building backend services, APIs, and business applications.
+- Web and Android application security assessment.
+- Data integrity, access control, and auditability.
+- Linux-based systems, automation, and operational reliability.
+- Applying emerging technologies to practical enterprise problems.
 
-### 🔐 Cybersecurity Toolkit
-<p>
-  <img src="https://cdn4.iconfinder.com/data/icons/macaron-1/48/BurpSuite-512.png" title="Burp Suite" width="35"/>
-  <img src="https://www.vectorlogo.zone/logos/metasploit/metasploit-icon.svg" title="Metasploit" width="35"/>
-  <img src="https://www.vectorlogo.zone/logos/owasp/owasp-icon.svg" title="OWASP" width="35"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/Java_logo.svg" title="Jadx (Java)" width="35"/>
-  <img src="https://www.vectorlogo.zone/logos/wireshark/wireshark-icon.svg" title="Wireshark" width="35"/>
-</p>
+I value clear engineering decisions, maintainable implementations, and security that is considered from the beginning—not treated as a final checklist.
 
-### ⚙️ DevOps & Tools
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" title="Docker" width="35"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" title="Linux" width="35"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="Git" width="35"/>
-</p>
+## Selected Projects
 
----
+A few projects that represent the areas I build and explore.
 
-## 📈 GitHub Stats
+### [burp-frame](https://github.com/Gashaw512/burp-frame)
+**Android security tooling · Python · CLI**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gashaw512&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Gashaw's GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Gashaw512&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+A cross-platform command-line toolkit that brings together recurring Android application assessment workflows, including device management, certificate configuration, traffic-interception setup, and dynamic-analysis integrations.
+
+### [EFM-FIR](https://github.com/Gashaw512/EFM-FIR)
+**Enterprise application · FastAPI · React · PostgreSQL**
+
+A fraud incident management application focused on structured incident records, investigation workflows, historical data, entity information, reporting, and access control. It is designed to complement existing transaction-monitoring systems, not replace them.
+
+### [Liyu POS](https://github.com/Gashaw512/liyu-pos)
+**Business software · Next.js · TypeScript · Supabase**
+
+A point-of-sale and operations platform designed with Ethiopian retail and hospitality use cases in mind. The project explores inventory, shift reconciliation, reporting, multilingual interfaces, and continuity when connectivity is unreliable.
+
+### [Fraud Watchlist](https://github.com/Gashaw512/fraud-watchlist)
+**Full-stack application · FastAPI · Next.js · Oracle**
+
+An application for managing structured watchlist records, with role-based access, search, audit activity, and analyst-oriented decision-support features.
 
 ---
 
-## 🌍 Let's Connect
+## Technologies
 
-- 🔗 [LinkedIn](https://www.linkedin.com/in/gashaw-kidanu-b52238233/)  
-- 🌐 [Portfolio Website](https://gashawkidane.vercel.app/)  
-- ✉️ Email: [kidanugashaw@gmail.com](mailto:kidanugashaw@gmail.com)  
-- 💬 Telegram: [@TechToEmpire](https://t.me/TechToEmpire)  
+**Languages**  
+Python · JavaScript · TypeScript · SQL
+
+**Application development**  
+FastAPI · React · Next.js · Node.js · PostgreSQL · Oracle · Supabase
+
+**Security and assessment**  
+Burp Suite · OWASP ZAP · Frida · MobSF · Nmap · Nessus · Wireshark
+
+**Systems and engineering**  
+Linux · Git · Docker · API design · Database design · Automation
+
+I use tools according to the problem at hand. My priority is understanding the system and choosing an approach that is effective, maintainable, and appropriate to its environment.
+
+## Current Areas of Exploration
+
+- Secure software development and practical DevSecOps.
+- Android application security and dynamic analysis.
+- API security, backend architecture, and database integrity.
+- Security automation and technical investigation.
+- Practical applications of AI in enterprise systems and cybersecurity.
+
+## Connect
+
+I welcome thoughtful technical discussions, collaboration, and opportunities to build useful software.
+
+- **LinkedIn:** [Gashaw Kidanu](https://www.linkedin.com/in/gashaw-kidanu-b52238233/)
+- **Portfolio:** [gashawkidane.vercel.app](https://gashawkidane.vercel.app/)
+- **Email:** [kidanugashaw@gmail.com](mailto:kidanugashaw@gmail.com)
+- **GitHub:** [@Gashaw512](https://github.com/Gashaw512)
 
 ---
 
-> *“Security is not a product, but a process.” — Bruce Schneier*  
+<sub>Build with purpose. Understand the system. Improve it continuously.</sub>
