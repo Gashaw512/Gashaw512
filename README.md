@@ -2,83 +2,60 @@
 
 # Gashaw Kidanu
 
-### Software Engineering · Cybersecurity · Systems Thinking
+**Software Engineer | Cybersecurity | Systems**
 
-**I build software around real problems, explore how complex systems work, and care about making technology dependable.**
+*Understanding systems. Building useful things. Making technology more dependable.*
 
 <br/>
 
-<a href="https://github.com/Gashaw512">
-  <img src="https://img.shields.io/badge/GitHub-Gashaw512-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/gashaw-kidanu-b52238233/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://gashawkidane.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Explore-536DFE?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
-
-<br/><br/>
-
-*Curiosity → Engineering → Useful Products*
+[GitHub](https://github.com/Gashaw512) &nbsp;·&nbsp;
+[LinkedIn](https://www.linkedin.com/in/gashaw-kidanu-b52238233/) &nbsp;·&nbsp;
+[Portfolio](https://gashawkidane.vercel.app/) &nbsp;·&nbsp;
+[Email](mailto:kidanugashaw@gmail.com)
 
 </div>
 
 ---
 
-## 👋 A little about me
+### A bit about my work
 
-My work sits at the intersection of **software development, cybersecurity, data, and enterprise systems**. I enjoy looking beyond the code: understanding the people, processes, and technical decisions behind a problem, then finding practical ways to improve it.
+I work across software development, cybersecurity, data, and system administration. What interests me most is the space between an idea and a working system: understanding the real need, making sound technical choices, and seeing how the result performs in practice.
 
-I am particularly interested in building systems that are secure, maintainable, and useful in real operating environments, especially in the growing technology ecosystem of Ethiopia.
+I care about the details that make software dependable: thoughtful design, clear workflows, secure access, reliable data, and maintainable code.
 
-## 🚀 Selected projects
+### Selected work
 
-A selection of projects that reflect the areas I enjoy exploring and building.
+A few projects that reflect the problems and technologies I enjoy exploring.
 
-| Project | What it is about |
+| Project | A closer look |
 |:--|:--|
-| [**EFM-FIR**](https://github.com/Gashaw512/EFM-FIR) | An enterprise fraud incident management platform exploring structured case handling, investigation workflows, reporting, and role-based access control. Ongoing development; business acceptance and production authorization remain outstanding. |
-| [**Liyu POS**](https://github.com/Gashaw512/liyu-pos) | Point-of-sale and business operations software, with a focus on sales, inventory, shift reconciliation, reporting, and offline-friendly workflows for local businesses. |
-| [**GlobaLeaks Rizeon**](https://github.com/Gashaw512/globaleaks-rizeon) | Work around the GlobaLeaks open-source whistleblowing platform, exploring secure reporting, privacy-conscious operations, and the deployment of technology that supports safer channels for raising concerns. |
-| **LiyuGebeta** <sub>🔒 Private project</sub> | A bilingual-facing ERP ecosystem concept and web experience focused on bringing business operations across different industries into a more connected digital environment. |
-| [**burp-frame**](https://github.com/Gashaw512/burp-frame) | A Python command-line toolkit that brings Android application security assessment workflows together for authorized testing. |
-| [**Key2Key**](https://github.com/Gashaw512/Key2Key) | A property and vehicle marketplace concept focused on listings, broker workflows, and building greater trust in digital asset discovery. |
+| [**burp-frame**](https://github.com/Gashaw512/burp-frame) | A Python CLI that brings together Android application assessment workflows for authorized security testing. |
+| [**scaffoldor**](https://github.com/Gashaw512/scaffoldor) | A project generator for full-stack applications, with a FastAPI backend, React frontend, and Keycloak integration. |
+| [**EFM-FIR**](https://github.com/Gashaw512/EFM-FIR) | An enterprise fraud incident management application focused on structured records, investigation workflows, reporting, and access control. It remains under development, with business acceptance and production authorization still outstanding. |
+| [**Liyu POS**](https://github.com/Gashaw512/liyu-pos) | Point-of-sale and operations software shaped around Ethiopian retail and hospitality needs, including inventory, shift reconciliation, reporting, and offline workflows. |
 
-## 🧰 Tools & technologies
+### Tools I work with
 
-**Languages & application development**  
+**Development**  
 Python · TypeScript · JavaScript · FastAPI · React · Next.js
 
-**Data & platforms**  
+**Data and platforms**  
 PostgreSQL · Oracle · Supabase · REST APIs · Database design
 
-**Cybersecurity**  
+**Security**  
 Burp Suite · OWASP ZAP · Frida · MobSF · Nmap · Nessus · Wireshark
 
-**Systems & engineering**  
-Linux · Git · Docker · Role-based access control · Automation · System administration
+**Systems**  
+Linux · Git · Docker · Automation · System administration
 
-## 🧭 Beyond the code
+### Beyond the code
 
-I am interested in the bigger engineering questions: how systems evolve, how technical decisions affect people and organizations, and how useful products can grow from real operational needs.
+I am interested in how systems evolve, how engineering choices affect people and organizations, and how useful products grow from real operational needs. I also enjoy exploring emerging technologies and ideas that could address challenges in Ethiopia's technology ecosystem.
 
-I also enjoy exploring ideas that connect software engineering with emerging technologies and opportunities in Ethiopia's technology ecosystem.
-
-## 🤝 Connect
-
-I welcome thoughtful conversations about software engineering, cybersecurity, enterprise technology, and practical product ideas.
+---
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/gashaw-kidanu-b52238233/">LinkedIn</a> ·
-<a href="https://gashawkidane.vercel.app/">Portfolio</a> ·
-<a href="mailto:kidanugashaw@gmail.com">Email</a>
-
-<br/><br/>
-
-**Build with care. Think in systems. Keep learning.**
-
-<sub>Designed with curiosity and a practical engineering mindset.</sub>
+*Build thoughtfully. Stay curious. Make it useful.*
 
 </div>
