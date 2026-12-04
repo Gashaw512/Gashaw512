@@ -2,9 +2,9 @@
 
 # Gashaw Kidanu
 
-**Software Engineering / Cybersecurity / Systems**
+**SOFTWARE ENGINEERING &nbsp; · &nbsp; CYBERSECURITY &nbsp; · &nbsp; SYSTEMS**
 
-*I like understanding how things work, building what is useful, and making systems more dependable.*
+I build practical software, explore how systems behave, and look for ways to make technology more dependable.
 
 <br/>
 
@@ -17,38 +17,89 @@
 
 ---
 
-## The work behind the code
+## What draws my attention
 
-My interests sit across software development, cybersecurity, data, and system administration. I enjoy the process of turning a real problem into a working system: understanding the people and workflows involved, making considered technical choices, and improving the result through testing and iteration.
+The interesting part of engineering is rarely just the code. It is understanding the problem, the people and processes around it, and the decisions that turn an idea into something useful.
 
-I pay attention to the less visible parts of good software too: reliable data, thoughtful access control, clear interfaces, maintainable code, and the security decisions that shape a system from the start.
+My work and interests span application development, cybersecurity, data, and system administration. I care about thoughtful architecture, clear workflows, reliable data, secure access, and software that can be maintained beyond its first release.
 
 ## Selected work
 
-A handful of projects, each exploring a different part of that picture.
+<div align="center">
 
-| Project | In brief |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Gashaw512/globaleaks-rizeon">GlobaLeaks Rizeon</a></h3>
+
+<sub>PRIVACY · SECURE REPORTING</sub>
+
+<p>Work centered on GlobaLeaks, an open-source whistleblowing platform. This project reflects my interest in privacy-conscious technology and secure channels for reporting concerns.</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Gashaw512/LiyuGebeta">LiyuGebeta</a></h3>
+
+<sub>WEB · BUSINESS SOFTWARE</sub>
+
+<p>A public-facing web experience for a multi-industry ERP concept, exploring how sectors such as retail, hospitality, and manufacturing could connect through one operational ecosystem.</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Gashaw512/Key2Key">Key2Key</a></h3>
+
+<sub>WEB APPLICATION · MARKETPLACE</sub>
+
+<p>A web-based property and vehicle marketplace concept, focused on bringing listings and discovery into one accessible digital experience.</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Gashaw512/liyu-pos">Liyu POS</a></h3>
+
+<sub>WEB · POINT OF SALE · OPERATIONS</sub>
+
+<p>Point-of-sale and business operations software shaped around Ethiopian retail and hospitality needs, including inventory, shift reconciliation, reporting, and offline-friendly workflows.</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Gashaw512/EFM-FIR">EFM-FIR</a></h3>
+
+<sub>ENTERPRISE · FRAUD INCIDENT MANAGEMENT</sub>
+
+<p>An incident management application focused on structured records, investigation workflows, reporting, and access control. It remains under development, with business acceptance and production authorization still outstanding.</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Gashaw512/burp-frame">burp-frame</a></h3>
+
+<sub>PYTHON · ANDROID SECURITY</sub>
+
+<p>A command-line toolkit that brings Android application assessment workflows together for authorized security testing.</p>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+## Technologies I work with
+
+| Area | Technologies |
 |:--|:--|
-| [**GlobaLeaks Rizeon**](https://github.com/Gashaw512/globaleaks-rizeon) | Work centered on GlobaLeaks, an open-source whistleblowing platform. It connects with my interest in privacy-conscious systems and secure channels for reporting concerns. |
-| [**LiyuGebeta**](https://github.com/Gashaw512/LiyuGebeta) | A public-facing web experience for a multi-industry ERP concept, exploring how business operations across sectors such as retail, hospitality, and manufacturing could be brought into one connected ecosystem. |
-| [**Key2Key**](https://github.com/Gashaw512/Key2Key) <sub>Private repository</sub> | A property and vehicle marketplace concept focused on making listings and discovery more organized and trustworthy. |
-| [**Liyu POS**](https://github.com/Gashaw512/liyu-pos) | Point-of-sale and operations software shaped around Ethiopian retail and hospitality needs, including inventory, shift reconciliation, reporting, and offline workflows. |
-| [**EFM-FIR**](https://github.com/Gashaw512/EFM-FIR) | An enterprise fraud incident management application focused on structured records, investigation workflows, reporting, and access control. It remains under development, with business acceptance and production authorization still outstanding. |
-| [**burp-frame**](https://github.com/Gashaw512/burp-frame) | A Python command-line toolkit that brings Android application assessment workflows together for authorized security testing. |
-
-## Tools in my workspace
-
-**Software**  
-Python · TypeScript · JavaScript · FastAPI · React · Next.js
-
-**Data and platforms**  
-PostgreSQL · Oracle · Supabase · REST APIs · Database design
-
-**Security**  
-Burp Suite · OWASP ZAP · Frida · MobSF · Nmap · Nessus · Wireshark
-
-**Systems**  
-Linux · Git · Docker · Automation · System administration
+| **Development** | Python · TypeScript · JavaScript · FastAPI · React · Next.js |
+| **Data and platforms** | PostgreSQL · Oracle · Supabase · REST APIs · Database design |
+| **Security** | Burp Suite · OWASP ZAP · Frida · MobSF · Nmap · Nessus · Wireshark |
+| **Systems** | Linux · Git · Docker · Automation · System administration |
 
 ## Beyond the code
 
@@ -60,6 +111,6 @@ I am interested in how systems evolve, how engineering decisions affect people a
 
 *Curious by nature. Practical by design.*
 
-<sub>Software · Security · Ideas worth building</sub>
+<sub>SOFTWARE &nbsp; / &nbsp; SECURITY &nbsp; / &nbsp; IDEAS WORTH BUILDING</sub>
 
 </div>
