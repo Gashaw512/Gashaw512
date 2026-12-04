@@ -31,6 +31,7 @@ A handful of projects, each exploring a different part of that picture.
 |:--|:--|
 | [**GlobaLeaks Rizeon**](https://github.com/Gashaw512/globaleaks-rizeon) | Work centered on GlobaLeaks, an open-source whistleblowing platform. It connects with my interest in privacy-conscious systems and secure channels for reporting concerns. |
 | [**LiyuGebeta**](https://github.com/Gashaw512/LiyuGebeta) | A public-facing web experience for a multi-industry ERP concept, exploring how business operations across sectors such as retail, hospitality, and manufacturing could be brought into one connected ecosystem. |
+| [**Key2Key**](https://github.com/Gashaw512/Key2Key) <sub>Private repository</sub> | A property and vehicle marketplace concept focused on making listings and discovery more organized and trustworthy. |
 | [**Liyu POS**](https://github.com/Gashaw512/liyu-pos) | Point-of-sale and operations software shaped around Ethiopian retail and hospitality needs, including inventory, shift reconciliation, reporting, and offline workflows. |
 | [**EFM-FIR**](https://github.com/Gashaw512/EFM-FIR) | An enterprise fraud incident management application focused on structured records, investigation workflows, reporting, and access control. It remains under development, with business acceptance and production authorization still outstanding. |
 | [**burp-frame**](https://github.com/Gashaw512/burp-frame) | A Python command-line toolkit that brings Android application assessment workflows together for authorized security testing. |
